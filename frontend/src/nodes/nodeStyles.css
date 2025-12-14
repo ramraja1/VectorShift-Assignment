@@ -1,0 +1,14 @@
+.base-node {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+  font-family: Inter, Arial, sans-serif;
+  color: #111827;
+}
+.base-node-title { font-weight:700; margin-bottom:6px; color:#0f172a; }
+.base-node-body { font-size:13px; }
+.base-node .field { margin-bottom:8px; }
+.base-node input, .base-node select, .base-node textarea { width:100%; padding:6px 8px; border-radius:6px; border:1px solid #d1d5db; box-sizing:border-box; font-size:13px; }
+.textnode-textarea { min-height:40px; resize:none; }
+.toolbar-btn { background:#111827; color:#fff; padding:10px 12px; border-radius:8px; margin-right:8px; cursor:pointer; border:none; }
+.submit-btn { padding:8px 14px; border-radius:8px; background:#111827; color:#fff; border:none; cursor:pointer; }
